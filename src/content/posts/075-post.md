@@ -6,12 +6,17 @@ tags: []
 slug: "gta6-출시일-가격-사양-총정리"
 numericId: 75
 description: "GTA6 출시일이 2026년 11월 19일로 확정됐어요. 가격, 플랫폼, PC판 소식까지 지금까지 공식 발표된 정보만 정리했습니다."
-thumbnail: ""
+thumbnail: "/images/75/gta6-official-art.jpg"
 ---
 
 <div class="contents_style">
 
 <p>GTA6 출시일이 몇 번이나 밀리다 보니 도대체 언제 나오는 건지 헷갈려서, 최근 락스타 공식 발표들을 싹 찾아보고 정리해봤어요. 루머 말고 <b>공식으로 확인된 것만</b> 모았습니다.</p>
+
+<figure class="imageblock alignCenter">
+<img src="/images/75/gta6-official-art.jpg" alt="GTA6 공식 키아트 — 루시아와 제이슨, 바이스 시티 배경" />
+<figcaption>락스타 게임즈 공식 사이트 키아트</figcaption>
+</figure>
 
 <h2>출시일은 언제?</h2>
 
@@ -27,7 +32,11 @@ thumbnail: ""
 
 <ul><li>스탠다드 에디션: <b>89,800원</b></li><li>얼티밋 에디션: <b>112,800원</b></li></ul>
 
-<p>북미는 각각 79.99달러, 99.99달러인데, 환율 생각하면 국내 가격이 딱히 비싸게 책정된 편은 아니에요.</p>
+<p>북미 가격은 각각 79.99달러, 99.99달러예요. 이 글 쓰는 시점 환율(1달러 ≈ 1,461원) 기준으로 그대로 환산해보면 이렇게 나옵니다.</p>
+
+<ul><li>스탠다드: 79.99달러 → 약 <b>116,900원</b> (실제 국내가 89,800원, 약 27,000원 저렴)</li><li>얼티밋: 99.99달러 → 약 <b>146,100원</b> (실제 국내가 112,800원, 약 33,000원 저렴)</li></ul>
+
+<p>단순 환율 계산보다 국내 가격이 오히려 20% 넘게 <b>더 저렴하게</b> 책정된 셈이에요. 다른 콘솔 게임들도 지역별 가격 정책 때문에 이런 차이가 종종 나긴 하는데, GTA6도 비슷한 경우로 보입니다. (환율은 매일 바뀌니 참고용으로만 봐주세요)</p>
 
 <h2>플랫폼 — PC판은 아직입니다</h2>
 
@@ -41,9 +50,19 @@ thumbnail: ""
 
 <h2>트레일러는 몇 개 나왔나</h2>
 
-<p>지금까지 정식 트레일러는 두 번 나왔어요.</p>
+<p>지금까지 정식 트레일러는 두 번 나왔어요. 바로 여기서 보실 수 있습니다.</p>
 
-<ol><li>1차 트레일러 — 2023년 12월 5일</li><li>2차 트레일러 — 2025년 5월 6일</li></ol>
+<p><b>1차 트레일러 (2023년 12월 5일)</b></p>
+
+<figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/QdBZY2fkU-0" width="860"></iframe>
+<figcaption>Grand Theft Auto VI - Trailer 1</figcaption>
+</figure>
+
+<p><b>2차 트레일러 (2025년 5월 6일)</b></p>
+
+<figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/yAi0MYo5Mzw" width="860"></iframe>
+<figcaption>Grand Theft Auto VI - Trailer 2</figcaption>
+</figure>
 
 <p>이 글 쓰는 시점(2026년 7월 말) 기준으로 3차 트레일러는 아직 안 나왔는데, 업계에서는 7월 말~8월 초 사이에 공개될 거라는 예측이 많아요. 이번엔 스토리보다 실제 게임플레이 위주로 보여줄 거라는 이야기도 있고요.</p>
 
