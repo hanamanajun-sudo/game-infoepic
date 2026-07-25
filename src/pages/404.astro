@@ -1,0 +1,150 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
+import Icons from '../components/Icons.astro';
+
+const allPosts = await getCollection('posts');
+const recentPosts = allPosts
+  .filter(p => p.data.description && p.data.description.length > 5)
+  .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime())
+  .slice(0, 6);
+---
+<BaseLayout
+  title="페이지를 찾을 수 없습니다"
+  description="요청하신 페이지를 찾을 수 없습니다."
+>
+  <Fragment slot="head">
+    <meta name="robots" content="noindex, follow" />
+  </Fragment>
+
+  <section class="page-header">
+    <div class="container">
+      <div class="error-code">
+        <Icons name="gamepad" size={28} />
+        404
+      </div>
+      <h1 class="page-title">페이지를 찾을 수 없습니다</h1>
+      <p class="page-desc">주소가 바뀌었거나 삭제된 글일 수 있어요. 아래에서 다시 찾아보세요.</p>
+      <div class="header-actions">
+        <a href="/" class="btn-home">
+          <Icons name="home" size={16} />
+          홈으로 가기
+        </a>
+        <a href="/category/" class="btn-category">
+          <Icons name="folder" size={16} />
+          카테고리 보기
+        </a>
+      </div>
+    </div>
+  </section>
+
+  {recentPosts.length > 0 && (
+    <section class="recent-section">
+      <div class="container">
+        <h2 class="section-title">
+          <Icons name="journal" size={18} />
+          최근 글
+        </h2>
+        <div class="post-grid">
+          {recentPosts.map(post => (
+            <PostCard
+              title={post.data.title}
+              slug={post.data.slug}
+              date={post.data.date}
+              category={post.data.category}
+              description={post.data.description}
+              thumbnail={post.data.thumbnail}
+              numericId={post.data.numericId}
+            />
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+</BaseLayout>
+
+<style>
+.page-header {
+  background: linear-gradient(135deg, #1a3a5c 0%, var(--color-primary) 100%);
+  color: #fff;
+  padding-block: 3rem;
+  text-align: center;
+}
+
+.error-code {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  opacity: 0.9;
+}
+
+.page-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 0.75rem;
+}
+
+.page-desc {
+  color: rgba(255,255,255,0.7);
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.header-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.btn-home, .btn-category {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.6rem 1.25rem;
+  border-radius: var(--radius-lg);
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: opacity 0.15s;
+}
+
+.btn-home {
+  background: #fff;
+  color: var(--color-primary);
+}
+
+.btn-category {
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+.btn-home:hover, .btn-category:hover {
+  opacity: 0.85;
+}
+
+.recent-section {
+  padding-block: 2.5rem;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+  color: var(--color-text);
+}
+
+.post-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+</style>
