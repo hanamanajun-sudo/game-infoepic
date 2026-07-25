@@ -49,11 +49,7 @@ thumbnail: ""
 
 <h2>정리하면</h2>
 
-<blockquote>- 출시일: 2026년 11월 19일 (PS5·Xbox Series X|S, PC는 미정)</blockquote>
-
-<blockquote>- 가격: 스탠다드 89,800원 / 얼티밋 112,800원</blockquote>
-
-<blockquote>- 3차 트레일러가 곧 나올 것으로 예상되는 상황</blockquote>
+<blockquote>- 출시일: 2026년 11월 19일 (PS5·Xbox Series X|S, PC는 미정)<br>- 가격: 스탠다드 89,800원 / 얼티밋 112,800원<br>- 3차 트레일러가 곧 나올 것으로 예상되는 상황</blockquote>
 
 <p>확정된 날짜가 나온 만큼 이제 진짜 얼마 안 남았다는 게 실감 나네요. 3차 트레일러 뜨면 바로 업데이트하겠습니다.</p>
 
