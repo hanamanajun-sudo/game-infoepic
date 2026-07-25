@@ -41,11 +41,11 @@ thumbnail: ""
 
 <p>닌텐도 코리아에서 Joy-Con 드리프트에 대해 무상 수리를 진행하고 있습니다.</p>
 
-<blockquote>닌텐도 고객지원 전화: 080-822-0024</blockquote>
+<blockquote>닌텐도 고객지원 전화: 1670-9900</blockquote>
 
-<blockquote>운영시간: 평일 09:00~18:00</blockquote>
+<blockquote>운영시간: 평일 09:30~17:30 (주말·공휴일 제외)</blockquote>
 
-<blockquote>온라인 수리 신청: <a href="http://nintendo.co.kr/" target="_blank" rel="noopener">nintendo.co.kr</a> → 고객지원 → 수리 서비스</blockquote>
+<blockquote>온라인 수리 신청: <a href="https://www.nintendo.co.kr/support/" target="_blank" rel="noopener">nintendo.co.kr 고객지원</a> → 수리 서비스</blockquote>
 
 <p>수리 기간은 보통 1~2주 정도 소요된다고 합니다.</p>
 
