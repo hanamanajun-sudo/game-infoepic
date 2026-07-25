@@ -6,7 +6,7 @@ tags: ["마인크래프트", "여름업데이트", "ChaosCubed"]
 slug: "minecraft-summer-2026-updates-chaos-cubed"
 numericId: 0
 description: "마인크래프트 2026 여름 업데이트 Chaos Cubed(26.2)와 곧 출시될 26.3 드롭 정보를 한눈에 정리합니다. 유황 동굴 찾는 법, 유황 큐브 활용법, 새 바이옴 미리보기까지!"
-thumbnail: ""
+thumbnail: "/images/0/chaos-cubed-key-art.jpg"
 ---
 
 <div class="contents_style">

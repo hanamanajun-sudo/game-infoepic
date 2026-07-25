@@ -6,7 +6,7 @@ tags: ["닌텐도", "스위치"]
 slug: "닌텐도-스위치-조이콘-드리프트-해결-방법-무상수리"
 numericId: 72
 description: "딸과 같이 스위치 하다가 캐릭터가 혼자 움직이는 현상이 생겼어요. Joy-Con 드리프트 문제인데 해결 방법과 무상 수리 신청 방법 정리했습니다."
-thumbnail: ""
+thumbnail: "/images/72/joycon-product.jpg"
 ---
 
 <div class="contents_style">

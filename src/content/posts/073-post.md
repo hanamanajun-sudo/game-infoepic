@@ -6,7 +6,7 @@ tags: ["마인크래프트"]
 slug: "minecraft-switch-weather-command"
 numericId: 73
 description: "닌텐도 스위치 마인크래프트에서 코맨드로 날씨를 맑음, 비, 천둥번개로 바꾸는 방법을 정리했습니다."
-thumbnail: ""
+thumbnail: "/images/73/minecraft-key-art.jpg"
 ---
 
 <div class="contents_style">
