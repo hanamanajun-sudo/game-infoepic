@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const today = new Date().toLocaleDateString('ko-KR', { year: 'numeric', month: 'long', day: 'numeric' });
+---
+<BaseLayout
+  title="면책조항"
+  description="게임인포에픽 면책조항 — 콘텐츠 정확성, 제휴 링크, 저작권 관련 안내"
+  canonical="/disclaimer/"
+>
+  <article class="static-page">
+    <div class="container">
+      <h1>면책조항</h1>
+      <p class="updated">최종 업데이트: {today}</p>
+
+      <h2>1. 콘텐츠 정확성</h2>
+      <p>본 사이트의 게임 정보는 작성 시점 기준으로 직접 플레이하거나 조사한 내용을 바탕으로 정리한 것입니다. 게임 업데이트, 패치 등으로 인해 정보가 변경될 수 있으며, 최신 정보와 다를 수 있습니다. 정확한 정보는 게임 공식 홈페이지 또는 배급사 공지를 참고하시기 바랍니다.</p>
+
+      <h2>2. 제휴 링크 (쿠팡 파트너스)</h2>
+      <p>본 사이트는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다. 제휴 링크를 통한 구매가 방문자에게 추가 비용을 발생시키지는 않습니다.</p>
+
+      <h2>3. 저작권</h2>
+      <p>게임 이미지, 트레일러 등은 각 게임 저작권자(닌텐도 등)에게 저작권이 있으며, 정보 전달 목적의 인용으로 사용합니다. 저작권 관련 문의는 <a href="/contact/">문의하기</a> 페이지를 통해 연락해 주세요.</p>
+
+      <h2>4. 책임의 한계</h2>
+      <p>본 사이트에 게재된 정보를 이용하여 발생하는 결과에 대해 운영자는 법적 책임을 지지 않습니다.</p>
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+.static-page {
+  padding-block: 2.5rem 5rem;
+}
+
+.static-page .container {
+  max-width: 740px;
+}
+
+.static-page h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.updated {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-bottom: 2rem;
+}
+
+.static-page h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin: 2rem 0 0.75rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--color-border);
+}
+
+.static-page p {
+  line-height: 1.8;
+  margin-bottom: 0.75rem;
+  color: var(--color-text);
+}
+
+.static-page a {
+  color: var(--color-secondary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+</style>

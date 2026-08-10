@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="사이트 소개"
+  description="게임인포에픽 소개 — 딸과 함께 닌텐도 스위치를 즐기는 부모가 직접 찾아보고 정리하는 게임 정보 블로그"
+  canonical="/about/"
+>
+  <article class="static-page">
+    <div class="container">
+      <h1>사이트 소개</h1>
+
+      <p>게임인포에픽은 딸과 함께 닌텐도 스위치를 즐기는 30-40대 부모가 운영하는 게임 정보 블로그입니다.</p>
+
+      <p>모여봐요 동물의 숲, 마인크래프트를 비롯한 스위치 게임을 직접 플레이하면서 궁금했던 것, 헷갈렸던 것, 아이와 함께 하면서 알게 된 팁을 찾아보고 정리해서 공유하고 있습니다.</p>
+
+      <h2>다루는 주제</h2>
+      <ul>
+        <li>닌텐도 스위치 신작·게임 정보</li>
+        <li>모여봐요 동물의 숲, 마인크래프트 공략·팁</li>
+        <li>게임 장르·용어 등 게임 지식</li>
+        <li>게임 업계 이슈</li>
+      </ul>
+
+      <h2>문의</h2>
+      <p>사이트 관련 문의는 <a href="/contact/">문의하기</a> 페이지를 참고해 주세요.</p>
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+.static-page {
+  padding-block: 2.5rem 5rem;
+}
+
+.static-page .container {
+  max-width: 740px;
+}
+
+.static-page h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 1.5rem;
+}
+
+.static-page h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin: 2rem 0 0.75rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--color-border);
+}
+
+.static-page p {
+  line-height: 1.8;
+  margin-bottom: 0.75rem;
+  color: var(--color-text);
+}
+
+.static-page ul {
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.static-page li {
+  margin-bottom: 0.35rem;
+  line-height: 1.7;
+}
+
+.static-page a {
+  color: var(--color-secondary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+</style>

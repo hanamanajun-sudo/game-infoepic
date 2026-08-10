@@ -1,0 +1,12 @@
+{
+  "_comment": "2026-07-30 조사로 이미 원인 규명 완료된 numericId 결번 목록. check_numericid_integrity.js가 이 목록에 없는 새 결번만 경고하도록 걸러내는 용도.",
+  "investigatedAt": "2026-07-30",
+  "confirmedDeleted": {
+    "_comment": "git log로 삭제 커밋 확인됨 — 의도적 정리(테스트/빈글/스팸), 복구 불필요",
+    "ids": [1, 4, 5, 6, 7, 8, 9, 14, 26, 39, 41, 42, 43, 63, 70]
+  },
+  "neverCommitted": {
+    "_comment": "git 이력에 전혀 없음 — Notion 초안이 발행 전 폐기됐거나 번호만 예약되고 안 쓰인 것으로 추정. 실제 라이브 URL이 존재한 적이 없어 색인/링크 유실 위험 없음",
+    "ids": [11, 17, 34, 36, 38, 54, 57]
+  }
+}

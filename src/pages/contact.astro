@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="문의하기"
+  description="게임인포에픽 문의 — 콘텐츠 오류 제보, 광고 문의, 기타 연락"
+  canonical="/contact/"
+>
+  <article class="static-page">
+    <div class="container">
+      <h1>문의하기</h1>
+
+      <p>게임인포에픽에 대한 문의, 콘텐츠 오류 제보, 광고 및 제휴 문의는 아래 이메일로 연락해 주세요.</p>
+
+      <p><a href="mailto:hanamanajun@gmail.com">hanamanajun@gmail.com</a></p>
+
+      <p>가능한 빠르게 확인 후 답변드리겠습니다.</p>
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+.static-page {
+  padding-block: 2.5rem 5rem;
+}
+
+.static-page .container {
+  max-width: 740px;
+}
+
+.static-page h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 1.5rem;
+}
+
+.static-page p {
+  line-height: 1.8;
+  margin-bottom: 0.75rem;
+  color: var(--color-text);
+}
+
+.static-page a {
+  color: var(--color-secondary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+</style>
